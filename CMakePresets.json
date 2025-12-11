@@ -1,0 +1,25 @@
+{
+    "version": 8,
+    "configurePresets": [
+        {
+            "name": "Release",
+            "displayName": "Build Release",
+            "description": "Produce Release build",
+            "binaryDir": "${sourceDir}/out/",
+            "cacheVariables": {
+                "CMAKE_INSTALL_PREFIX": "out",
+                "CMAKE_BUILD_TYPE": "Release"
+            }
+        },
+        {
+            "name": "Debug",
+            "displayName": "Build Debug",
+            "description": "Produce Debug build",
+            "binaryDir": "${sourceDir}/out/",
+            "cacheVariables": {
+                "CMAKE_INSTALL_PREFIX": "out",
+                "CMAKE_BUILD_TYPE": "Debug"
+            }
+        }
+    ]
+}
