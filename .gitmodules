@@ -1,3 +1,6 @@
 [submodule "thirdparty/gl3w"]
 	path = thirdparty/gl3w
 	url = https://github.com/skaslev/gl3w.git
+[submodule "thirdparty/GleedSDL"]
+	path = thirdparty/GleedSDL
+	url = https://github.com/MrOnlineCoder/GleedSDL.git

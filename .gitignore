@@ -1,1 +1,4 @@
 out
+assets
+CMakeCache.txt
+_deps

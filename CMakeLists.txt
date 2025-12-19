@@ -3,6 +3,7 @@ project(Dolls-in-Psuedo-Paradise)
 enable_language(C)
 
 add_subdirectory(thirdparty/gl3w)
+add_subdirectory(thirdparty/GleedSDL)
 
 add_executable(dipp)
 
@@ -12,4 +13,4 @@ set(CMAKE_LINKER_TYPE MOLD)
 target_sources(dipp PRIVATE main.c)
 
 find_package(SDL3)
-target_link_libraries(dipp PRIVATE SDL3::SDL3 gl3w)
+target_link_libraries(dipp PRIVATE SDL3::SDL3 gl3w Gleed)

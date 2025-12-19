@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/hourai/Documents/git/oc/Dolls in Pseudo-Paradise/cmake_install.cmake",
+		"/home/hourai/Documents/git/oc/Dolls in Pseudo-Paradise/thirdparty/gl3w/cmake_install.cmake",
+		"/home/hourai/Documents/git/oc/Dolls in Pseudo-Paradise/thirdparty/GleedSDL/cmake_install.cmake",
+		"/home/hourai/Documents/git/oc/Dolls in Pseudo-Paradise/_deps/libopus-build/cmake_install.cmake",
+		"/home/hourai/Documents/git/oc/Dolls in Pseudo-Paradise/thirdparty/GleedSDL/examples/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
