@@ -3,4 +3,4 @@
 	url = https://github.com/skaslev/gl3w.git
 [submodule "thirdparty/GleedSDL"]
 	path = thirdparty/GleedSDL
-	url = https://github.com/MrOnlineCoder/GleedSDL.git
+	url = https://github.com/hourai-branch/GleedSDL.git
